@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Veena006/LeetCode/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/Veena006/LeetCode/tree/master/0037-sudoku-solver) |
 | [0053-maximum-subarray](https://github.com/Veena006/LeetCode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/Veena006/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Veena006/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Veena006/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Veena006/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Veena006/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Veena006/LeetCode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Veena006/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Veena006/LeetCode/tree/master/0189-rotate-array) |
 ## Divide and Conquer
 |  |
